@@ -1,6 +1,8 @@
-project kali ini menggunakan angular dan ci yang di integrasikan.
+Project uas ini menggunakan angular dan ci yang di integrasikan.
+Membuat aplikasi buku tamu hotels
 
-Langkah dalam pembuatan list tamu hotels : 
+
+Langkah dalam pembuatan buku tamu hotels : 
 
 1. Membuat component login dan buku
 Komponen yang kita buat ini digunakan sebagai halaman utama aplikasi, untuk membuatnya masuk ke folder project, kemudian ketikkan perintah berikut:
