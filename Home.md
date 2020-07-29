@@ -87,13 +87,13 @@ Kemudian kita lanjut mengatur tampilan halaman buku, buka buku.component.html ke
 ![image](https://user-images.githubusercontent.com/62319231/88701846-c7465000-d134-11ea-9f0d-b98642e08e49.png)
 
 
-Jangan lupa tambahkan css pada todo.component.css
+Jangan lupa tambahkan css pada buku.component.css
 
 
 ![image](https://user-images.githubusercontent.com/62319231/88701936-da592000-d134-11ea-8ced-b95823c24518.png)
 
 
-Selanjutnya kita akan membuat dialog untuk menambahkan data / kegiatan. Saya menggunakan komponen dialog material desain.
+Selanjutnya kita akan membuat dialog untuk menambahkan data / buku tamu. Saya menggunakan komponen dialog material desain.
 
 Sebelumnya buat dulu komponen baru untuk tambah data, ketikka perintah berikut.
 
@@ -101,13 +101,13 @@ ng g c tambah-data
 Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya.
 
 
-![image](https://user-images.githubusercontent.com/62319231/88702059-04aadd80-d135-11ea-98ee-1fa09c9f9346.png)
+![image](https://user-images.githubusercontent.com/62319231/88809558-7ab74f00-d1de-11ea-932b-2d27e5b61af2.png)
 
 
 Fungsi buatKegiatan() berfungsi untuk menampilkan dialog tambah-data yang sudah kita buat, sehingga tampilannya menjadi seperti ini.
 
 
-![image](https://user-images.githubusercontent.com/62319231/88702119-22784280-d135-11ea-95af-e7490a06211b.png)
+![image](https://user-images.githubusercontent.com/62319231/88809660-96225a00-d1de-11ea-932c-b26c9c636b61.png)
 
 
 selanjutnya membuat back end (codeigniter 4)
@@ -271,8 +271,29 @@ Halaman login :
 
 Ketika login berhasil masuk ke halaman buku yang membuat CRUD :
 
-![image](https://user-images.githubusercontent.com/62319231/88704482-530dab80-d138-11ea-811b-4ee55cc2b43d.png)
+![image](https://user-images.githubusercontent.com/62319231/88810326-6e7fc180-d1df-11ea-9079-57b847c87c4b.png)
 
 
+ketika akan menambahkan dftr tamu : 
 
-Mohon maaf apabila proses pengerjaan dan penyampian masih belum sempurna dan sesuai 
+![image](https://user-images.githubusercontent.com/62319231/88810443-89523600-d1df-11ea-85c4-f35533009dc7.png)
+
+
+NOTE : 
+
+untuk integrasi angular dan ci sudah sesuai dengan modul dan materi yang di sampaikan. tetapi terdapat masalah dalam pengecekan integrasi seperti gambar di bawah. 
+
+![image](https://user-images.githubusercontent.com/62319231/88810777-ffef3380-d1df-11ea-99c2-95f055306fef.png)
+
+
+tetapi ketika saya coba di  leptop yang berbeda hasil nya berjalan dan sesuai.
+seperti contoh gambar d bawah ini.
+
+
+![akmal](https://user-images.githubusercontent.com/62319231/88810988-3927a380-d1e0-11ea-8d9f-8b869fdc5da9.jpeg)
+
+Mungkin bisa di koreksi kembali salah tepat nya dimana.
+Mohon maaf apabila proses pengerjaan dan penyampian masih belum sempurna dan kurang tepat waktu di karenakan jaringan dan proses pengerjaan nya.
+
+Terima kasih 💯 
+
