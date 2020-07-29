@@ -281,12 +281,12 @@ ketika akan menambahkan dftr tamu :
 
 NOTE : 
 
-untuk integrasi angular dan ci sudah sesuai dengan modul dan materi yang di sampaikan. tetapi terdapat masalah dalam pengecekan integrasi seperti gambar di bawah. 
+untuk integrasi angular dan ci sudah sesuai dengan modul dan materi yang di telah sampaikan. tetapi terdapat masalah dalam pengecekan integrasi seperti gambar di bawah. 
 
 ![image](https://user-images.githubusercontent.com/62319231/88810777-ffef3380-d1df-11ea-99c2-95f055306fef.png)
 
 
-tetapi ketika saya coba di  leptop yang berbeda hasil nya berjalan dan sesuai.
+tetapi ketika saya mencoba di  leptop yang berbeda hasil nya berjalan dan sesuai.
 seperti contoh gambar d bawah ini.
 
 
